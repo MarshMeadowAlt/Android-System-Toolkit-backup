@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Android-System-Toolkit](https://github.com/MarshMeadow/Android-System-Toolkit)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Android Tools & Apps
 
 A comprehensive collection of Android tools, apps, and resources for streaming, development, customization, and more.
